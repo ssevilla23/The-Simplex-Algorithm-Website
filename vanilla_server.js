@@ -239,5 +239,5 @@ http.createServer( (req, res) => {
         })
     }
 }).listen(8080, () => {
-    console.log('Simplex Algorithm Server (Simple) running at: https://localhost:8080')
+    console.log('Simplex Algorithm Server (Vanilla Node.js) running at: https://localhost:8080')
 })
