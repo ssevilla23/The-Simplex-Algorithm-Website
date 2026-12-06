@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: #CAF0F8;
+    color:#03045E;
+    font-size: large;
+}
+
+.main-content-box{
+    background-color: #90E0EF;
+    margin: 25px 50px 35px 50px;
+    padding: 10px 50px 30px 50px;
+    border-radius: 12px;
+}
+
+.main-input-box{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /*Items will wrap down to the next row so it won't exceed the container size*/
+}
+
+.expression-box{
+    background-color: white;
+    color: #03045E;
+    border-radius: 12px;
+    padding: 10px;
+    margin: 0px 50px 0px 50px;
+}
+
+.constraints-box{
+    background-color: #00B4D8;
+    color: #03045E;
+    border-radius: 12px;
+    padding: 10px;
+    margin: 0px 50px 25px 50px;
+}
+
+.result-box {
+    background-color: #0077B6;
+    color: white;
+    border-radius: 12px;
+    padding: 10px;
+    margin: 0px 50px 25px 50px;
+}
+
+.transition-box{
+    display: flex;
+    justify-content: center;
+}
+
+#next, #previous {
+    flex: 1;
+    padding: 15px 100px;;
+    border-radius: 12px;
+    margin: 15px;
+    font-size: large;
+    border: none;
+}
+
+#next {
+    background-color: #0077B6;
+    color: white;
+}
+
+#previous {
+    background-color: white;
+    color: #03045E;
+}
+
+#next:hover,#previous:hover{
+    background-color: #03045E;
+    color: white;
+}
+
+#next:active, #previous:active{
+    background-color:orange;
+}
+
+footer{
+    background-color: #03045E;
+    color: white;
+    margin-top: 50px;
+    padding: 15px;
+}
+
+#line{
+    border: #0077B6 solid 1px;
+    margin: 30px 50px;
+}
+
+.instructions-box{
+    margin: 15px 50px;
+}

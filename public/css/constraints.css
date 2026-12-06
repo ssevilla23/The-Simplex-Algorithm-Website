@@ -1,0 +1,172 @@
+body {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: #CAF0F8;
+    color:#03045E;
+    font-size: large;
+}
+
+.coe-num-box {
+    background-color: #90E0EF;
+    margin: 25px 25%;
+    padding: 15px 50px 30px 50px;
+    border-radius: 12px;
+}
+
+.main-enter-coe-box{
+    background-color: #90E0EF;
+    margin: 25px 50px 0 50px;
+    padding: 30px 50px;
+    border-radius: 12px;
+}
+
+.main-input-box{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /*Items will wrap down to the next row so it won't exceed the container size*/
+}
+
+.row-title{
+    flex: 0 0 100%; /*Take up the full width of the flexbox, forcing the other items to wrap downward*/
+}
+
+.x-variable-box{
+    display: flex; /*Allows us to flexibly control how the content is positioned*/
+    justify-content: center; /*Centers the child elements inside the parent box*/
+    gap: 50px;
+    flex: 2; /*Will take up 2 times the amount of the space compared to the 1 flex item*/
+    flex-wrap: wrap;
+}
+
+.inequality-and-RHS-box{
+    display: flex;
+    flex: 1;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding: 0 25px;
+}
+
+.inequality-field-box{
+    display: flex;
+    flex-direction: column; /*Items will be lined up vertically in a column*/
+    flex: 1;
+}
+
+.RHS-field-box{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.x-field-box{
+    display: flex;
+    flex-direction: column; /*Aligns the child elements vertically in a column*/
+}
+
+.expression-box{
+    background-color: #00B4D8;
+    color: #03045E;
+    border-radius: 12px;
+    padding: 10px;
+    margin: 0px 50px 0px 50px;
+}
+
+.constraints-box{
+    background-color: #0077B6;
+    color: white;
+    border-radius: 12px;
+    padding: 10px;
+    margin: 0px 50px 25px 50px;
+}
+
+input, select {
+    padding: 10px 15px;
+    border-radius: 12px;
+    border: 0;
+    font-size: large;
+    color: #03045E;
+}
+
+.control-box {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+#random, #clear {
+    flex: 1;
+    background-color: white;
+    color: #03045E;
+    border-radius: 12px;
+    font-size: large;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+#random{
+    margin-left: 200px;
+}
+
+#clear{
+    margin-right: 200px;
+}
+
+#random:hover, #clear:hover {
+    background-color: #03045E;
+    color: white;
+}
+
+#random:active, #clear:active {
+    background-color: orange;
+}
+
+.transition-box{
+    display: flex;
+    justify-content: center;
+}
+
+#next, #previous {
+    flex: 1;
+    padding: 15px 100px;;
+    border-radius: 12px;
+    margin: 15px;
+    font-size: large;
+}
+
+#next {
+    background-color: #0077B6;
+    color: white;
+}
+
+#previous {
+    background-color: white;
+    color: #03045E;
+}
+
+#next:hover,#previous:hover{
+    background-color: #03045E;
+    color: white;
+}
+
+#next:active, #previous:active{
+    background-color:orange;
+}
+
+footer{
+    background-color: #03045E;
+    color: white;
+    margin-top: 50px;
+    padding: 15px;
+}
+
+#line{
+    border: #0077B6 solid 1px;
+    margin: 30px 50px;
+}
+
+.instructions-box{
+    margin: 15px 50px;
+}

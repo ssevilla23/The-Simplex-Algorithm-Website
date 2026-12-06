@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Problem - The Simplex Algorithm</title>
+        <link rel="icon" type="image/png" href="/favicon.png">
+        <link rel="stylesheet" href="navigation.css"></link>
+        <link rel="stylesheet" href="problem.css"></link>
+        <script src="problem.js"></script>
+    </head>
+    <body onload="initializePage()">
+        <!-- Navigation Bar -->
+        <div class="main-nav-box">
+            <h1 class="main-title">The Simplex Algorithm</h1>
+            <div class="top-title-box">
+                <div class="progress-label">Progress</div>
+                <div class="step-label">Step 1 of 3</div>
+            </div>
+            <div class="progress-bars-box">
+                <div class="progress-bar active"></div>
+                <div class="progress-bar"></div>
+                <div class="progress-bar"></div>
+            </div>
+            <div class="steps-label-box">
+                <div class="steps-label">Problem</div>
+                <div class="steps-label">Constraints</div>
+                <div class="steps-label">Solution</div>
+            </div>
+        </div>
+
+         <!-- Define the Problem - Main Content -->
+        <div class="main-page-box">
+            <h1>1. Define The Problem</h1>
+            <div class="var-num-box">
+                <h3>Choose the Number of Variables</h3>
+                <input type="number" id="num-of-variables" min="1" oninput="updateInputFields()">
+            </div>
+            <div class="main-enter-coe-box">
+                <h3>Enter Variable Coefficients</h3>
+
+                <!-- Input Fields will be entered here depending on the num-of-variables -->
+                <div id="input-box"></div>
+
+            </div>
+            <div class="expression-box">
+                <h2 id="expression"></h2>
+            </div>
+        </div>
+
+        <!-- Holds the controls and transition buttons at the bottom-->
+        <div class="main-buttons-box">
+            <div class="control-box">
+                <input type="button" value="Randomize" id='random' onclick="randomizeInput()">
+                <input type="button" value="Clear" id='clear' onclick="resetThePage()">
+            </div>
+
+            <!-- When clicked, talks to the server and asks it to load the constraints page-->
+            <form class="transition-box" action="/constraints.html" method="GET">
+                <input type="submit" value="Next" id="next">
+            </form>
+        </div>
+
+        <hr id="line">
+
+        <!-- Displays the instructions on how to use the website -->
+        <div class="instructions-box">
+            <h2>Description</h2>
+            <p> This website simulates the Simplex Algorithm by taking
+                user input for an expression to maximize along with its
+                corresponding constraint expressions. This model only
+                handles maximization problems and requires at least 1 variable
+                in the expression to solve. It handles real-number coefficients
+                where all rational numbers are written as decimals. Additionally,
+                any coefficient input box left blank will automatically be treated as a 1.
+                First, create the expression you want to maximize by filling out the coefficients
+                for every x. Second, do the same its corresponding constraint expressions.
+                The website will then display the results by either showing the maximum
+                value along with the values for every x, stating that Z can increase forever,
+                or stating that there is no optimal solution.
+            </p>
+        </div>
+        <footer>
+            <p>&copy; 2026 Website by Sevilla Smith &bull; Simplex Model by Liam Staudinger</p>
+            <p>Created for CSC 337: Web Programming &bull; Fall 2026 &bull; The University of Arizona</p>
+        </footer>
+    </body>
+</html>

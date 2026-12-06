@@ -1,0 +1,50 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+input {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.main-nav-box{
+    text-align: center;
+    margin: 30px;
+    font-size: x-large;
+    color: #03045E;
+}
+
+.top-title-box{
+    display: flex;
+    justify-content: space-between; /*Puts space between progress-label and step-label*/
+    margin-bottom: 15px;
+}
+
+.progress-bars-box{
+    display: flex; /*Allows us to flexibly change the position of the child elements inside the parent*/
+    flex-direction: row; /*Lines up my bars in a row*/
+    gap: 3vw; /*Puts space the size of the viewport width 3 between my progress bars*/
+    margin-bottom: 5px;
+}
+
+.progress-bar{
+    background-color: white;
+    height: 15px;
+    flex: 1; /*Controls how much the element will grow, shrink, initialize in the space relative to its siblings*/
+    border-radius: 20px; /*Bevels my progress bars*/
+}
+
+.active{
+    background-color: #00B4D8;
+}
+
+.steps-label-box{
+    display: flex;
+    flex-direction: row; /*Lines up my step labels in a row percetly under progress bar*/
+    gap: 3vw; /*Puts space the size of the viewport width 3 between my progress bars*/
+}
+
+.steps-label{
+    flex: 1;
+}

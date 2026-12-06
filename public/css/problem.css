@@ -1,0 +1,120 @@
+body {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: #CAF0F8;
+    color:#03045E;
+    font-size: large;
+}
+
+.var-num-box {
+    background-color: #90E0EF;
+    margin: 25px 25%;
+    padding: 15px 50px 30px 50px;
+    border-radius: 12px;
+}
+
+.main-enter-coe-box{
+    background-color: #90E0EF;
+    margin: 25px 50px 0 50px;
+    padding: 30px 50px;
+    border-radius: 12px;
+}
+
+.expression-box{
+    background-color: #0077B6;
+    color: white;
+    border-radius: 12px;
+    padding: 10px;
+    margin: 0px 50px 25px 50px;
+}
+
+#input-box{
+    display: flex; /*Allows us to flexibly control how the content is positioned*/
+    flex-direction: row; /*Child elements will be lined in a row next to each other*/
+    justify-content: center; /*Center the child elements inside the parent container*/
+    gap: 50px; /*Make a space of 50px between every child element*/
+    flex-wrap: wrap; /*Force elements to start on a new line if it is about to overload the container*/
+}
+
+.input-field-box{
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    padding: 10px 15px;
+    border-radius: 12px;
+    border: 0;
+    font-size: large;
+    color: #03045E;
+}
+
+.control-box {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+#random, #clear {
+    flex: 1;
+    background-color: white;
+    color: #03045E;
+    border-radius: 12px;
+    font-size: large;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+#random{
+    margin-left: 200px;
+}
+
+#clear{
+    margin-right: 200px;
+}
+
+#random:hover, #clear:hover {
+    background-color: #03045E;
+    color: white;
+}
+
+#random:active, #clear:active {
+    background-color: orange;
+}
+
+#next {
+    background-color: #0077B6;
+    color: white;
+    padding: 15px 100px;;
+    border-radius: 12px;
+    margin: 15px;
+    font-size: large;
+}
+
+#next:hover{
+    background-color: #03045E;
+    color: white;
+}
+
+#next:active{
+    background-color:orange;
+}
+
+footer{
+    background-color: #03045E;
+    color: white;
+    margin-top: 50px;
+    padding: 15px;
+}
+
+#line{
+    border: #0077B6 solid 1px;
+    margin: 30px 50px;
+}
+
+.instructions-box{
+    margin: 15px 50px;
+}
